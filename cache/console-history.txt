@@ -1,0 +1,69 @@
+await contract.addIssuer("0xA417A4f12eE83edf039E5C8fb3a1b5BcEBFD4Dcb");
+await admin.getAddress();
+await contract.admin();
+ );
+   admin 
+   "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd", 
+   "CertificateRegistry", 
+const contract = await ethers.getContractAt(
+await admin.getAddress();
+const admin = signers[0];
+const signers = await ethers.getSigners();
+ );
+   admin 
+   "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd", 
+   "CertificateRegistry", 
+const contract = await ethers.getContractAt(
+... );
+...   admin
+...   "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd",
+...   "CertificateRegistry",
+const contract = await ethers.getContractAt(
+await contract.admin();
+);
+  admin
+  "0x1B9f6d18d6Fa5664b32e68215e67c9Ab0aD14b12",
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
+await admin.getAddress();
+const admin = signers[0];
+const signers = await ethers.getSigners();
+.exit
+const signers = await ethers.getSigners();
+... );
+...   "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd"
+...   "CertificateRegistry",
+const contract = await ethers.getContractAt(
+);
+  admin
+  "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd",
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
+  admin
+  "0x1B9f6d18d6Fa5664b32e68215e67c9Ab0aD14b12",
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
+);
+  admin
+  "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd",
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
+await admin.getAddress();
+const admin = signers[0];
+const signers = await ethers.getSigners();
+await signer.getAddress();
+const signer = await ethers.getSigner();
+);
+  "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd"
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
+await contract.addIssuer("ISSUER_WALLET_ADDRESS");
+);
+  "0xBeF4EeDe07f7c40e24E523F0Ecc707F3B4621cEd" 
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
+await contract.addIssuer("ISSUER_WALLET_ADDRESS");
+);
+  "YOUR_CONTRACT_ADDRESS"
+  "CertificateRegistry",
+const contract = await ethers.getContractAt(
